@@ -1,152 +1,765 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Jayson Theo — 金融 AI 研究者</title><style>@layer base{html,body{margin:0;padding:0;scroll-behavior:smooth;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"error":"#ba1a1a","surface-container":"#f4f4f5","secondary-container":"#e4e4e7","primary-container":"#747474","inverse-on-surface":"#f2f0f0","inverse-surface":"#18181b","surface-variant":"#e4e4e7","secondary-fixed":"#e4e4e7","outline":"#747878","error-container":"#ffdad6","on-tertiary-fixed-variant":"#464747","on-primary-container":"#ffffff","surface-container-high":"#e9e8e7","on-tertiary":"#ffffff","on-secondary-fixed":"#0a0a0a","tertiary-container":"#747474","tertiary-fixed":"#e4e4e7","on-primary-fixed":"#0a0a0a","on-secondary":"#ffffff","on-primary":"#ffffff","inverse-primary":"#c7c6c6","on-background":"#0a0a0a","on-surface":"#0a0a0a","on-surface-variant":"#52525b","background":"#ffffff","primary":"#0a0a0a","on-tertiary-fixed":"#0a0a0a","surface-container-highest":"#e4e4e7","on-secondary-container":"#646464","on-tertiary-container":"#ffffff","on-secondary-fixed-variant":"#464747","on-primary-fixed-variant":"#464747","secondary-fixed-dim":"#c7c6c6","on-error-container":"#93000a","surface-tint":"#5e5e5e","outline-variant":"#e4e4e7","surface-container-low":"#fafafa","surface":"#ffffff","tertiary":"#5c5c5c","tertiary-fixed-dim":"#c7c6c6","secondary":"#5e5e5e","surface-container-lowest":"#ffffff","primary-fixed":"#e4e4e7","primary-fixed-dim":"#c7c6c6","surface-bright":"#ffffff","surface-dim":"#dbdad9","on-error":"#ffffff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"gutter":"1.5rem","space-xs":"0.25rem","margin":"2rem","space-xl":"4rem","space-lg":"2rem","space-md":"1rem","space-sm":"0.5rem"},"fontFamily":{"headline-lg":["Geist","Inter","sans-serif"],"headline-sm":["Geist","Inter","sans-serif"],"body-md":["Inter","sans-serif"],"label-sm":["JetBrains Mono","Public Sans","monospace"],"label-md":["JetBrains Mono","Public Sans","monospace"],"body-sm":["Inter","sans-serif"],"headline-md":["Geist","Inter","sans-serif"],"headline-lg-mobile":["Geist","Inter","sans-serif"],"label-lg":["Inter","Public Sans","sans-serif"],"body-lg":["Inter","sans-serif"]},"fontSize":{"headline-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-md":["16px",{"lineHeight":"28px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"500"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-sm":["14px",{"lineHeight":"22px","fontWeight":"400"}],"headline-md":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"30px","fontWeight":"400"}]}}}}</script>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl border-b border-outline-variant"><div class="h-16 max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-12 items-center"><div class="col-span-6 font-label-lg text-label-lg text-on-surface tracking-tight">Jayson Theo</div><nav class="col-span-6 flex items-center justify-end gap-8" data-active-classes="text-on-surface"><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#about">简介</a><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#articles">文章</a><a class="font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#contact">联系</a></nav></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
-<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-32 lg:py-44">
-<div class="grid grid-cols-12 gap-6">
-<div class="col-span-12 lg:col-span-10">
-<h1 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface">
-          探索金融智能的边界。
-        </h1>
-<p class="mt-6 font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
-          Jayson Theo · 金融 AI 研究者 — 专注金融大模型、量化交易、AI 投资、金融智能体、金融本体建模与金融场景 FDE 落地。
-        </p>
-</div>
-</div>
-</section>
-<section class="w-full border-t border-outline-variant" id="about">
-<div class="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
-<div class="grid grid-cols-12 gap-y-10 lg:gap-x-8">
-<div class="col-span-12 lg:col-span-3">
-<span class="font-label-md text-label-md text-on-surface-variant uppercase">01 / 简介</span>
-</div>
-<div class="col-span-12 lg:col-span-9 flex flex-col gap-16">
-<div class="flex flex-col gap-6 max-w-3xl">
-<p class="font-body-lg text-body-lg text-on-surface">
-              致力于基础人工智能与机构级金融系统的交叉研究。我的工作在研究前沿探索金融大模型、量化交易、AI 投资与金融智能体的边界，同时将系统根植于严谨的金融本体建模之中。
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayson Theo — 金融 AI 研究者</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "background": "#FFFFFF",
+            "surface": "#FFFFFF",
+            "surface-subtle": "#F8FAFC",
+            "on-surface": "#090D16",
+            "on-surface-variant": "#526074",
+            "outline-variant": "#E2E8F0",
+            "quantum-cyan": "#0284C7",
+            "quantum-indigo": "#4F46E5"
+          },
+          fontFamily: {
+            "headline": ["Geist", "Inter", "sans-serif"],
+            "body": ["Inter", "sans-serif"],
+            "mono": ["JetBrains Mono", "monospace"],
+            "math": ["STIX Two Text", "Cambria Math", "Georgia", "serif"]
+          },
+          fontSize: {
+            "headline-lg": ["52px", { lineHeight: "60px", letterSpacing: "-0.03em", fontWeight: "600" }],
+            "headline-sm": ["19px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "500" }],
+            "body-lg": ["18px", { lineHeight: "30px", fontWeight: "400" }],
+            "body-md": ["16px", { lineHeight: "28px", fontWeight: "400" }],
+            "body-sm": ["13.5px", { lineHeight: "24px", fontWeight: "400" }],
+            "label-lg": ["13px", { lineHeight: "20px", letterSpacing: "0.02em", fontWeight: "500" }],
+            "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.04em", fontWeight: "500" }],
+            "label-sm": ["10.5px", { lineHeight: "14px", letterSpacing: "0.08em", fontWeight: "500" }]
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+        background-color: #FFFFFF;
+        color: #090D16;
+      }
+      body {
+        overscroll-behavior: none;
+        background-image:
+          radial-gradient(ellipse 68% 48% at 78% 14%, rgba(2, 132, 199, 0.055), transparent 65%),
+          radial-gradient(ellipse 52% 42% at 18% 68%, rgba(79, 70, 229, 0.045), transparent 68%),
+          linear-gradient(to right, rgba(15, 23, 42, 0.028) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(15, 23, 42, 0.028) 1px, transparent 1px);
+        background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+        background-attachment: fixed;
+      }
+    }
+    ::-webkit-scrollbar { display: none; }
+
+    /* Ambient Flowing Hairline Border Shimmer */
+    .quantum-divider {
+      position: relative;
+      border-top: 1px solid rgba(226, 232, 240, 0.9);
+    }
+    .quantum-divider::after {
+      content: "";
+      position: absolute;
+      top: -1px;
+      left: 0;
+      width: 240px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(2, 132, 199, 0.55), rgba(79, 70, 229, 0.45), transparent);
+      animation: border-scan 11s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .quantum-divider.delay-1::after { animation-delay: 3.5s; }
+    .quantum-divider.delay-2::after { animation-delay: 7s; }
+
+    @keyframes border-scan {
+      0% { transform: translateX(-240px); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateX(calc(100vw + 240px)); opacity: 0; }
+    }
+
+    /* Translucent Glass Frame with Subtle Animated Gradient Border */
+    .lab-glass-frame {
+      position: relative;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(248, 250, 252, 0.68));
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(203, 213, 225, 0.72);
+    }
+    .lab-glass-frame::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      pointer-events: none;
+      background: linear-gradient(120deg, rgba(2, 132, 199, 0.22), transparent 36%, transparent 64%, rgba(79, 70, 229, 0.2));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      padding: 1px;
+      opacity: 0.75;
+    }
+
+    /* Bloch Sphere & Quantum Circuit Animations */
+    @keyframes bloch-meridian {
+      0%, 100% { transform: scaleX(1); opacity: 0.75; }
+      50% { transform: scaleX(0.32); opacity: 0.4; }
+    }
+    @keyframes bloch-equator {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(0.82); }
+    }
+    @keyframes bloch-vector-sway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(14deg); }
+    }
+    @keyframes ket-ring-pulse {
+      0% { transform: scale(1); opacity: 0.65; }
+      100% { transform: scale(2.8); opacity: 0; }
+    }
+    @keyframes wire-signal {
+      0% { stroke-dashoffset: 160; opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { stroke-dashoffset: -160; opacity: 0; }
+    }
+    @keyframes cursor-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes ambient-float {
+      0%, 100% { transform: translateY(0px); opacity: 0.055; }
+      50% { transform: translateY(-8px); opacity: 0.095; }
+    }
+
+    .bloch-meridian {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: bloch-meridian 11s ease-in-out infinite;
+    }
+    .bloch-equator {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: bloch-equator 9s ease-in-out infinite;
+    }
+    .bloch-vector-group {
+      transform-origin: 265px 80px;
+      animation: bloch-vector-sway 8s ease-in-out infinite;
+    }
+    .ket-pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ket-ring-pulse 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .wire-pulse-1 { stroke-dasharray: 22 160; animation: wire-signal 4.6s linear infinite; }
+    .wire-pulse-2 { stroke-dasharray: 18 160; animation: wire-signal 5.8s linear 1.4s infinite; }
+    .wire-pulse-3 { stroke-dasharray: 16 160; animation: wire-signal 6.4s linear 2.6s infinite; }
+    .type-cursor {
+      display: inline-block;
+      width: 7px;
+      height: 14px;
+      background-color: #0284C7;
+      vertical-align: -2px;
+      margin-left: 2px;
+      animation: cursor-blink 1s step-end infinite;
+    }
+    .ambient-formula {
+      animation: ambient-float 10s ease-in-out infinite;
+    }
+    .ambient-formula.slow { animation-duration: 14s; animation-delay: 2.5s; }
+    .ambient-formula.slower { animation-duration: 16s; animation-delay: 5s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .quantum-divider::after, .bloch-meridian, .bloch-equator, .bloch-vector-group,
+      .ket-pulse-ring, .wire-pulse-1, .wire-pulse-2, .wire-pulse-3,
+      .type-cursor, .ambient-formula {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-body-md text-on-surface antialiased selection:bg-[#0284C7]/15 selection:text-[#0284C7]">
+
+  <!-- Full-Viewport Translucent Ambient Riemann Hypothesis Background Layer -->
+  <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden select-none" aria-hidden="true">
+    <canvas id="ambient-riemann-canvas" class="w-full h-full block"></canvas>
+
+    <!-- Whisper-Quiet Floating Riemann Mathematical Formula Watermarks -->
+    <div class="hidden lg:block fixed top-[15%] left-[4%] font-math text-[15px] tracking-wide text-[#090D16] ambient-formula">
+      ζ(s) = ∑<sub>n=1</sub><sup>∞</sup> n<sup>−s</sup> = ∏<sub>p</sub> (1 − p<sup>−s</sup>)<sup>−1</sup>
+    </div>
+    <div class="hidden lg:block fixed top-[48%] right-[3.5%] font-math text-[14px] tracking-wide text-[#0284C7] ambient-formula slow">
+      ζ(s) = 2<sup>s</sup>π<sup>s−1</sup>sin(πs/2)Γ(1−s)ζ(1−s)
+    </div>
+    <div class="hidden lg:block fixed bottom-[14%] left-[4.5%] font-math text-[14px] tracking-wide text-[#4F46E5] ambient-formula slower">
+      Z(t) = e<sup>iθ(t)</sup>ζ(½ + it) = 0 · Ĥ|ψ<sub>n</sub>⟩ = t<sub>n</sub>|ψ<sub>n</sub>⟩
+    </div>
+
+    <!-- Subtle Right-Edge Vertical Critical Line Micro-Telemetry -->
+    <div class="hidden xl:flex fixed right-4 top-1/2 -translate-y-1/2 flex-col items-center gap-3 opacity-40">
+      <div class="w-px h-16 bg-gradient-to-b from-transparent via-[#0284C7]/60 to-transparent"></div>
+      <span id="edge-telemetry" class="font-mono text-[9.5px] tracking-[0.14em] text-[#526074] tabular-nums [writing-mode:vertical-rl]">
+        Re(s)=0.5 · t=14.1347 · Z=0.000
+      </span>
+      <div class="w-px h-16 bg-gradient-to-b from-transparent via-[#4F46E5]/50 to-transparent"></div>
+    </div>
+  </div>
+
+  <!-- Header: Light Quantum Lab Telemetry Bar -->
+  <header class="fixed top-0 w-full z-50 bg-white/75 backdrop-blur-xl border-b border-outline-variant/80">
+    <div class="h-16 max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-12 items-center">
+      <div class="col-span-6 sm:col-span-4 font-mono text-label-lg text-on-surface tracking-tight">
+        JAYSON THEO <span class="text-quantum-cyan mx-1">//</span> FIN.AI
+      </div>
+      <div class="hidden sm:flex sm:col-span-4 items-center justify-center gap-2">
+        <span class="inline-block w-1.5 h-1.5 rounded-full bg-quantum-cyan/80"></span>
+        <span id="header-formula" class="font-mono text-[11px] text-on-surface-variant tracking-wider tabular-nums">
+          ζ(½ + 14.13i) → 0
+        </span>
+      </div>
+      <nav class="col-span-6 sm:col-span-4 flex items-center justify-end gap-8">
+        <a class="font-mono text-label-md text-on-surface-variant hover:text-quantum-cyan transition-colors" href="#about">简介</a>
+        <a class="font-mono text-label-md text-on-surface-variant hover:text-quantum-cyan transition-colors" href="#articles">文章</a>
+        <a class="font-mono text-label-md text-on-surface-variant hover:text-quantum-cyan transition-colors" href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Layer (Clean 3-Module Architecture Floating Above Ambient Computation) -->
+  <main class="relative z-10 w-full pt-16">
+    <div class="flex flex-col w-full">
+
+      <!-- Hero Section -->
+      <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-24 lg:py-36">
+        <div class="grid grid-cols-12 gap-y-12 lg:gap-x-10 items-center">
+          <div class="col-span-12 lg:col-span-7">
+            <div class="font-mono text-label-sm uppercase text-quantum-cyan mb-5 tracking-[0.12em]">
+              QUANTUM · AI · FINANCIAL SYSTEMS
+            </div>
+            <h1 class="font-headline text-4xl sm:text-headline-lg text-on-surface">
+              探索金融智能的边界。
+            </h1>
+            <p class="mt-6 font-body text-body-lg text-on-surface-variant max-w-2xl">
+              Jayson Theo · 金融 AI 研究者 — 专注金融大模型、量化交易、AI 投资、金融智能体、金融本体建模与金融场景 FDE 落地。
             </p>
-<p class="font-body-md text-body-md text-on-surface-variant">
-              在理论探索之外，我专注于真实金融场景下的前线部署工程（FDE）落地，推动可解释、高可靠、经得起实盘检验的金融智能系统在投研与交易核心链路中发挥长期价值。
-            </p>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12 pt-6">
-<div class="border-t border-outline-variant pt-4">
-<div class="flex items-baseline justify-between gap-2 mb-3">
-<span class="font-label-sm text-label-sm text-on-surface-variant/75 tabular-nums">01</span>
-<span class="font-label-sm text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/70">Financial LLMs</span>
-</div>
-<h3 class="font-headline-sm text-[19px] leading-7 font-medium tracking-[-0.01em] text-on-surface">金融大模型</h3>
-<p class="font-body-sm text-[13.5px] leading-[1.8] text-on-surface-variant mt-2.5">面向金融语境的领域预训练、推理增强与合规对齐。</p>
-</div>
-<div class="border-t border-outline-variant pt-4">
-<div class="flex items-baseline justify-between gap-2 mb-3">
-<span class="font-label-sm text-label-sm text-on-surface-variant/75 tabular-nums">02</span>
-<span class="font-label-sm text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/70">Quantitative Trading</span>
-</div>
-<h3 class="font-headline-sm text-[19px] leading-7 font-medium tracking-[-0.01em] text-on-surface">量化交易</h3>
-<p class="font-body-sm text-[13.5px] leading-[1.8] text-on-surface-variant mt-2.5">融合统计规律与深度表征的多频策略与微观结构建模。</p>
-</div>
-<div class="border-t border-outline-variant pt-4">
-<div class="flex items-baseline justify-between gap-2 mb-3">
-<span class="font-label-sm text-label-sm text-on-surface-variant/75 tabular-nums">03</span>
-<span class="font-label-sm text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/70">AI Investing</span>
-</div>
-<h3 class="font-headline-sm text-[19px] leading-7 font-medium tracking-[-0.01em] text-on-surface">AI 投资</h3>
-<p class="font-body-sm text-[13.5px] leading-[1.8] text-on-surface-variant mt-2.5">结合非结构化叙事、财报研报与多因子体系的智能投研。</p>
-</div>
-<div class="border-t border-outline-variant pt-4">
-<div class="flex items-baseline justify-between gap-2 mb-3">
-<span class="font-label-sm text-label-sm text-on-surface-variant/75 tabular-nums">04</span>
-<span class="font-label-sm text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/70">Financial Agents</span>
-</div>
-<h3 class="font-headline-sm text-[19px] leading-7 font-medium tracking-[-0.01em] text-on-surface">金融智能体</h3>
-<p class="font-body-sm text-[13.5px] leading-[1.8] text-on-surface-variant mt-2.5">具备工具调用、记忆与风控约束的自主投研协同系统。</p>
-</div>
-<div class="border-t border-outline-variant pt-4">
-<div class="flex items-baseline justify-between gap-2 mb-3">
-<span class="font-label-sm text-label-sm text-on-surface-variant/75 tabular-nums">05</span>
-<span class="font-label-sm text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/70">Financial Ontology</span>
-</div>
-<h3 class="font-headline-sm text-[19px] leading-7 font-medium tracking-[-0.01em] text-on-surface">金融本体建模</h3>
-<p class="font-body-sm text-[13.5px] leading-[1.8] text-on-surface-variant mt-2.5">刻画资产、事件与因果传导的结构化金融知识骨架。</p>
-</div>
-<div class="border-t border-outline-variant pt-4">
-<div class="flex items-baseline justify-between gap-2 mb-3">
-<span class="font-label-sm text-label-sm text-on-surface-variant/75 tabular-nums">06</span>
-<span class="font-label-sm text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/70">Financial FDE</span>
-</div>
-<h3 class="font-headline-sm text-[19px] leading-7 font-medium tracking-[-0.01em] text-on-surface">金融场景 FDE 落地</h3>
-<p class="font-body-sm text-[13.5px] leading-[1.8] text-on-surface-variant mt-2.5">深入机构核心链路的前线工程交付与实盘闭环验证。</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="w-full border-t border-outline-variant" id="articles">
-<div class="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
-<div class="grid grid-cols-12 gap-y-10 lg:gap-x-8">
-<div class="col-span-12 lg:col-span-3">
-<span class="font-label-md text-label-md text-on-surface-variant uppercase">02 / 文章</span>
-</div>
-<div class="col-span-12 lg:col-span-9">
-<div class="flex flex-col border-t border-outline-variant">
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#">
-<span class="col-span-12 sm:col-span-2 font-label-sm text-[11px] tracking-[0.04em] text-on-surface-variant/75 tabular-nums">2026.11</span>
-<span class="col-span-12 sm:col-span-7 font-body-lg text-[17px] leading-[1.65] text-on-surface group-hover:text-on-surface/65 transition-colors">从金融本体建模到可验证推理：构建高可靠金融大模型的底层骨架</span>
-<span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-label-sm text-[10.5px] tracking-[0.08em] uppercase text-on-surface-variant/75 group-hover:text-on-surface transition-colors"><span>Ontology &amp; LLM</span><span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#">
-<span class="col-span-12 sm:col-span-2 font-label-sm text-[11px] tracking-[0.04em] text-on-surface-variant/75 tabular-nums">2026.09</span>
-<span class="col-span-12 sm:col-span-7 font-body-lg text-[17px] leading-[1.65] text-on-surface group-hover:text-on-surface/65 transition-colors">AI 投资与金融智能体的范式演进：非结构化叙事与多因子 Alpha 的融合</span>
-<span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-label-sm text-[10.5px] tracking-[0.08em] uppercase text-on-surface-variant/75 group-hover:text-on-surface transition-colors"><span>AI Investing &amp; Agents</span><span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#">
-<span class="col-span-12 sm:col-span-2 font-label-sm text-[11px] tracking-[0.04em] text-on-surface-variant/75 tabular-nums">2026.07</span>
-<span class="col-span-12 sm:col-span-7 font-body-lg text-[17px] leading-[1.65] text-on-surface group-hover:text-on-surface/65 transition-colors">量化交易中的神经符号策略与市场微观结构建模</span>
-<span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-label-sm text-[10.5px] tracking-[0.08em] uppercase text-on-surface-variant/75 group-hover:text-on-surface transition-colors"><span>Quant Trading</span><span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#">
-<span class="col-span-12 sm:col-span-2 font-label-sm text-[11px] tracking-[0.04em] text-on-surface-variant/75 tabular-nums">2026.05</span>
-<span class="col-span-12 sm:col-span-7 font-body-lg text-[17px] leading-[1.65] text-on-surface group-hover:text-on-surface/65 transition-colors">金融场景 FDE 落地方法论：从实验室评测到真实投研生产系统</span>
-<span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-label-sm text-[10.5px] tracking-[0.08em] uppercase text-on-surface-variant/75 group-hover:text-on-surface transition-colors"><span>Financial FDE</span><span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#">
-<span class="col-span-12 sm:col-span-2 font-label-sm text-[11px] tracking-[0.04em] text-on-surface-variant/75 tabular-nums">2026.02</span>
-<span class="col-span-12 sm:col-span-7 font-body-lg text-[17px] leading-[1.65] text-on-surface group-hover:text-on-surface/65 transition-colors">金融大模型的幻觉边界、合规约束与实盘评测基准</span>
-<span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-label-sm text-[10.5px] tracking-[0.08em] uppercase text-on-surface-variant/75 group-hover:text-on-surface transition-colors"><span>Financial LLM</span><span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="w-full border-t border-outline-variant" id="contact">
-<div class="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
-<div class="grid grid-cols-12 gap-y-10 lg:gap-x-8">
-<div class="col-span-12 lg:col-span-3">
-<span class="font-label-md text-label-md text-on-surface-variant uppercase">03 / 联系</span>
-</div>
-<div class="col-span-12 lg:col-span-9">
-<div class="flex flex-col border-t border-outline-variant">
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="mailto:hello@jaysontheo.ai">
-<span class="col-span-12 sm:col-span-4 font-label-sm text-[11px] tracking-[0.08em] uppercase text-on-surface-variant/75">Email</span>
-<span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body-md text-[15.5px] text-on-surface group-hover:text-on-surface/65 transition-colors"><span>hello@jaysontheo.ai</span><span class="inline-block text-on-surface-variant/75 group-hover:text-on-surface transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#" rel="noopener noreferrer" target="_blank">
-<span class="col-span-12 sm:col-span-4 font-label-sm text-[11px] tracking-[0.08em] uppercase text-on-surface-variant/75">Google Scholar</span>
-<span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body-md text-[15.5px] text-on-surface group-hover:text-on-surface/65 transition-colors"><span>学术论文与引用</span><span class="inline-block text-on-surface-variant/75 group-hover:text-on-surface transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#" rel="noopener noreferrer" target="_blank">
-<span class="col-span-12 sm:col-span-4 font-label-sm text-[11px] tracking-[0.08em] uppercase text-on-surface-variant/75">GitHub</span>
-<span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body-md text-[15.5px] text-on-surface group-hover:text-on-surface/65 transition-colors"><span>开源代码与评测集</span><span class="inline-block text-on-surface-variant/75 group-hover:text-on-surface transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-<a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant hover:border-on-surface/35 transition-colors" href="#" rel="noopener noreferrer" target="_blank">
-<span class="col-span-12 sm:col-span-4 font-label-sm text-[11px] tracking-[0.08em] uppercase text-on-surface-variant/75">X / Twitter</span>
-<span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body-md text-[15.5px] text-on-surface group-hover:text-on-surface/65 transition-colors"><span>@jaysontheo</span><span class="inline-block text-on-surface-variant/75 group-hover:text-on-surface transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span></span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-</div></main><footer class="w-full bg-surface border-t border-outline-variant"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-8 flex items-center justify-between"><span class="font-label-md text-label-md text-on-surface-variant">© 2026 Jayson Theo</span><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#">返回顶部 ↑</a></div></footer></body></html>
+          </div>
+
+          <div class="col-span-12 lg:col-span-5 flex flex-col gap-5">
+            <!-- Translucent Glass Quantum Circuit + Bloch Sphere -->
+            <div class="lab-glass-frame p-5">
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-outline-variant/70">
+                <span class="font-mono text-[10px] tracking-[0.1em] uppercase text-on-surface-variant">BLOCH_CIRCUIT // Q-SIM</span>
+                <span id="phase-readout" class="font-mono text-[10px] tracking-[0.06em] text-quantum-cyan tabular-nums">θ=0.38π · φ=1.24π</span>
+              </div>
+              <div class="flex items-center justify-center">
+                <svg class="w-full max-w-[350px] h-auto" fill="none" viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg">
+                  <line stroke="#E2E8F0" stroke-width="1" x1="22" x2="172" y1="40" y2="40" />
+                  <line stroke="#E2E8F0" stroke-width="1" x1="22" x2="172" y1="80" y2="80" />
+                  <line stroke="#E2E8F0" stroke-width="1" x1="22" x2="172" y1="120" y2="120" />
+                  <line class="wire-pulse-1" stroke="#0284C7" stroke-width="1.25" stroke-linecap="round" x1="22" x2="172" y1="40" y2="40" />
+                  <line class="wire-pulse-2" stroke="#4F46E5" stroke-width="1.25" stroke-linecap="round" x1="22" x2="172" y1="80" y2="80" />
+                  <line class="wire-pulse-3" stroke="#0284C7" stroke-width="1.25" stroke-linecap="round" x1="22" x2="172" y1="120" y2="120" />
+                  <text fill="#526074" font-family="JetBrains Mono, monospace" font-size="9" x="4" y="43">|q0⟩</text>
+                  <text fill="#526074" font-family="JetBrains Mono, monospace" font-size="9" x="4" y="83">|q1⟩</text>
+                  <text fill="#526074" font-family="JetBrains Mono, monospace" font-size="9" x="4" y="123">|q2⟩</text>
+                  <rect fill="#FFFFFF" height="20" stroke="#0284C7" stroke-width="1" width="20" x="46" y="30" />
+                  <text fill="#0284C7" font-family="JetBrains Mono, monospace" font-size="10" font-weight="500" x="53" y="43.5">H</text>
+                  <rect fill="#FFFFFF" height="20" stroke="#4F46E5" stroke-width="1" width="20" x="90" y="70" />
+                  <text fill="#4F46E5" font-family="JetBrains Mono, monospace" font-size="10" font-weight="500" x="96.5" y="83.5">U</text>
+                  <line stroke="#0284C7" stroke-width="1" x1="134" x2="134" y1="40" y2="120" />
+                  <circle cx="134" cy="40" fill="#0284C7" r="3" />
+                  <circle cx="134" cy="120" fill="#FFFFFF" r="7" stroke="#0284C7" stroke-width="1" />
+                  <line stroke="#0284C7" stroke-width="1" x1="129" x2="139" y1="120" y2="120" />
+                  <line stroke="#0284C7" stroke-width="1" x1="134" x2="134" y1="115" y2="125" />
+                  <line stroke="#CBD5E1" stroke-dasharray="2 3" stroke-width="1" x1="192" x2="192" y1="14" y2="146" />
+                  <circle cx="265" cy="80" r="52" stroke="#CBD5E1" stroke-width="1" />
+                  <ellipse class="bloch-equator" cx="265" cy="80" rx="52" ry="15" stroke="#CBD5E1" stroke-width="1" />
+                  <ellipse class="bloch-meridian" cx="265" cy="80" rx="22" ry="52" stroke="#94A3B8" stroke-dasharray="2 2.5" stroke-width="1" />
+                  <line stroke="#E2E8F0" stroke-width="1" x1="265" x2="265" y1="20" y2="140" />
+                  <line stroke="#E2E8F0" stroke-width="1" x1="205" x2="325" y1="80" y2="80" />
+                  <g class="bloch-vector-group">
+                    <line stroke="#0284C7" stroke-width="1.35" x1="265" x2="297" y1="80" y2="42" />
+                    <circle class="ket-pulse-ring" cx="297" cy="42" r="3" stroke="#0284C7" stroke-width="1" />
+                    <circle cx="297" cy="42" fill="#0284C7" r="2.6" />
+                    <text fill="#0284C7" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="500" x="303" y="40">|ψ⟩</text>
+                  </g>
+                  <circle cx="265" cy="80" fill="#4F46E5" r="2.2" />
+                  <text fill="#526074" font-family="JetBrains Mono, monospace" font-size="9" x="260" y="14">|0⟩</text>
+                  <text fill="#526074" font-family="JetBrains Mono, monospace" font-size="9" x="260" y="154">|1⟩</text>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Translucent Glass Typewriter Code Block -->
+            <div class="lab-glass-frame">
+              <div class="flex items-center justify-between px-4 py-2 border-b border-outline-variant/75 bg-white/50">
+                <span class="font-mono text-[11px] text-on-surface-variant">research_spec.py</span>
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-[10px] tracking-[0.06em] text-quantum-indigo uppercase">PYTHON 3.12</span>
+                  <button id="replay-code" type="button" class="font-mono text-[10px] tracking-[0.06em] uppercase text-on-surface-variant hover:text-quantum-cyan transition-colors cursor-pointer">
+                    ↻ REPLAY
+                  </button>
+                </div>
+              </div>
+              <pre class="p-4 font-mono text-[12px] leading-[1.75] overflow-x-auto min-h-[116px]"><code id="typewriter-code" class="text-on-surface"></code><span class="type-cursor" aria-hidden="true"></span></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / 简介 -->
+      <section class="w-full quantum-divider bg-white/55 backdrop-blur-[2px]" id="about">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
+          <div class="grid grid-cols-12 gap-y-10 lg:gap-x-8">
+            <div class="col-span-12 lg:col-span-3">
+              <span class="font-mono text-label-md text-on-surface-variant uppercase tracking-wider">01 / 简介</span>
+            </div>
+            <div class="col-span-12 lg:col-span-9 flex flex-col gap-16">
+              <div class="flex flex-col gap-6 max-w-3xl">
+                <p class="font-body text-body-lg text-on-surface">
+                  致力于基础人工智能与机构级金融系统的交叉研究。我的工作在研究前沿探索金融大模型、量化交易、AI 投资与金融智能体的边界，同时将系统根植于严谨的金融本体建模之中。
+                </p>
+                <p class="font-body text-body-md text-on-surface-variant">
+                  在理论探索之外，我专注于真实金融场景下的前线部署工程（FDE）落地，推动可解释、高可靠、经得起实盘检验的金融智能系统在投研与交易核心链路中发挥长期价值。
+                </p>
+              </div>
+
+              <!-- 3x2 Swiss Quantum Grid -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12 pt-4">
+                <div class="border-t border-outline-variant/90 pt-4 hover:border-quantum-cyan/70 transition-colors">
+                  <div class="flex items-baseline justify-between gap-2 mb-3">
+                    <span class="font-mono text-label-sm text-quantum-cyan tabular-nums">|01⟩</span>
+                    <span class="font-mono text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/80">Financial LLMs</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface">金融大模型</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-2.5">面向金融语境的领域预训练、推理增强与合规对齐。</p>
+                </div>
+
+                <div class="border-t border-outline-variant/90 pt-4 hover:border-quantum-cyan/70 transition-colors">
+                  <div class="flex items-baseline justify-between gap-2 mb-3">
+                    <span class="font-mono text-label-sm text-quantum-cyan tabular-nums">|02⟩</span>
+                    <span class="font-mono text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/80">Quantitative Trading</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface">量化交易</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-2.5">融合统计规律与深度表征的多频策略与微观结构建模。</p>
+                </div>
+
+                <div class="border-t border-outline-variant/90 pt-4 hover:border-quantum-cyan/70 transition-colors">
+                  <div class="flex items-baseline justify-between gap-2 mb-3">
+                    <span class="font-mono text-label-sm text-quantum-cyan tabular-nums">|03⟩</span>
+                    <span class="font-mono text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/80">AI Investing</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface">AI 投资</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-2.5">结合非结构化叙事、财报研报与多因子体系的智能投研。</p>
+                </div>
+
+                <div class="border-t border-outline-variant/90 pt-4 hover:border-quantum-cyan/70 transition-colors">
+                  <div class="flex items-baseline justify-between gap-2 mb-3">
+                    <span class="font-mono text-label-sm text-quantum-cyan tabular-nums">|04⟩</span>
+                    <span class="font-mono text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/80">Financial Agents</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface">金融智能体</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-2.5">具备工具调用、记忆与风控约束的自主投研协同系统。</p>
+                </div>
+
+                <div class="border-t border-outline-variant/90 pt-4 hover:border-quantum-cyan/70 transition-colors">
+                  <div class="flex items-baseline justify-between gap-2 mb-3">
+                    <span class="font-mono text-label-sm text-quantum-cyan tabular-nums">|05⟩</span>
+                    <span class="font-mono text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/80">Financial Ontology</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface">金融本体建模</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-2.5">刻画资产、事件与因果传导的结构化金融知识骨架。</p>
+                </div>
+
+                <div class="border-t border-outline-variant/90 pt-4 hover:border-quantum-cyan/70 transition-colors">
+                  <div class="flex items-baseline justify-between gap-2 mb-3">
+                    <span class="font-mono text-label-sm text-quantum-cyan tabular-nums">|06⟩</span>
+                    <span class="font-mono text-[10px] tracking-[0.08em] uppercase text-on-surface-variant/80">Financial FDE</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface">金融场景 FDE 落地</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-2.5">深入机构核心链路的前线工程交付与实盘闭环验证。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / 文章 -->
+      <section class="w-full quantum-divider delay-1 bg-white/55 backdrop-blur-[2px]" id="articles">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
+          <div class="grid grid-cols-12 gap-y-10 lg:gap-x-8">
+            <div class="col-span-12 lg:col-span-3">
+              <span class="font-mono text-label-md text-on-surface-variant uppercase tracking-wider">02 / 文章</span>
+            </div>
+            <div class="col-span-12 lg:col-span-9">
+              <div class="flex flex-col border-t border-outline-variant/90">
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#">
+                  <span class="col-span-12 sm:col-span-2 font-mono text-[11px] tracking-[0.04em] text-on-surface-variant tabular-nums">2026.11</span>
+                  <span class="col-span-12 sm:col-span-7 font-body text-[17px] leading-[1.65] text-on-surface group-hover:text-quantum-cyan transition-colors">从金融本体建模到可验证推理：构建高可靠金融大模型的底层骨架</span>
+                  <span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-mono text-label-sm uppercase text-on-surface-variant group-hover:text-quantum-cyan transition-colors">
+                    <span>Ontology &amp; LLM</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#">
+                  <span class="col-span-12 sm:col-span-2 font-mono text-[11px] tracking-[0.04em] text-on-surface-variant tabular-nums">2026.09</span>
+                  <span class="col-span-12 sm:col-span-7 font-body text-[17px] leading-[1.65] text-on-surface group-hover:text-quantum-cyan transition-colors">AI 投资与金融智能体的范式演进：非结构化叙事与多因子 Alpha 的融合</span>
+                  <span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-mono text-label-sm uppercase text-on-surface-variant group-hover:text-quantum-cyan transition-colors">
+                    <span>AI Investing &amp; Agents</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#">
+                  <span class="col-span-12 sm:col-span-2 font-mono text-[11px] tracking-[0.04em] text-on-surface-variant tabular-nums">2026.07</span>
+                  <span class="col-span-12 sm:col-span-7 font-body text-[17px] leading-[1.65] text-on-surface group-hover:text-quantum-cyan transition-colors">量化交易中的神经符号策略与市场微观结构建模</span>
+                  <span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-mono text-label-sm uppercase text-on-surface-variant group-hover:text-quantum-cyan transition-colors">
+                    <span>Quant Trading</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#">
+                  <span class="col-span-12 sm:col-span-2 font-mono text-[11px] tracking-[0.04em] text-on-surface-variant tabular-nums">2026.05</span>
+                  <span class="col-span-12 sm:col-span-7 font-body text-[17px] leading-[1.65] text-on-surface group-hover:text-quantum-cyan transition-colors">金融场景 FDE 落地方法论：从实验室评测到真实投研生产系统</span>
+                  <span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-mono text-label-sm uppercase text-on-surface-variant group-hover:text-quantum-cyan transition-colors">
+                    <span>Financial FDE</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-2 py-7 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#">
+                  <span class="col-span-12 sm:col-span-2 font-mono text-[11px] tracking-[0.04em] text-on-surface-variant tabular-nums">2026.02</span>
+                  <span class="col-span-12 sm:col-span-7 font-body text-[17px] leading-[1.65] text-on-surface group-hover:text-quantum-cyan transition-colors">金融大模型的幻觉边界、合规约束与实盘评测基准</span>
+                  <span class="col-span-12 sm:col-span-3 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-mono text-label-sm uppercase text-on-surface-variant group-hover:text-quantum-cyan transition-colors">
+                    <span>Financial LLM</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / 联系 -->
+      <section class="w-full quantum-divider delay-2 bg-white/60 backdrop-blur-[2px]" id="contact">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
+          <div class="grid grid-cols-12 gap-y-10 lg:gap-x-8">
+            <div class="col-span-12 lg:col-span-3">
+              <span class="font-mono text-label-md text-on-surface-variant uppercase tracking-wider">03 / 联系</span>
+            </div>
+            <div class="col-span-12 lg:col-span-9">
+              <div class="flex flex-col border-t border-outline-variant/90">
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="mailto:hello@jaysontheo.ai">
+                  <span class="col-span-12 sm:col-span-4 font-mono text-[11px] tracking-[0.08em] uppercase text-on-surface-variant">Email</span>
+                  <span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body text-[15.5px] text-on-surface group-hover:text-quantum-cyan transition-colors">
+                    <span>hello@jaysontheo.ai</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#" rel="noopener noreferrer" target="_blank">
+                  <span class="col-span-12 sm:col-span-4 font-mono text-[11px] tracking-[0.08em] uppercase text-on-surface-variant">Google Scholar</span>
+                  <span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body text-[15.5px] text-on-surface group-hover:text-quantum-cyan transition-colors">
+                    <span>学术论文与引用</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#" rel="noopener noreferrer" target="_blank">
+                  <span class="col-span-12 sm:col-span-4 font-mono text-[11px] tracking-[0.08em] uppercase text-on-surface-variant">GitHub</span>
+                  <span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body text-[15.5px] text-on-surface group-hover:text-quantum-cyan transition-colors">
+                    <span>开源代码与评测集</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+                <a class="group grid grid-cols-12 items-baseline gap-x-4 gap-y-1 py-6 border-b border-outline-variant/90 hover:border-quantum-cyan/60 transition-colors" href="#" rel="noopener noreferrer" target="_blank">
+                  <span class="col-span-12 sm:col-span-4 font-mono text-[11px] tracking-[0.08em] uppercase text-on-surface-variant">X / Twitter</span>
+                  <span class="col-span-12 sm:col-span-8 sm:text-right inline-flex sm:justify-end items-baseline gap-1.5 font-body text-[15.5px] text-on-surface group-hover:text-quantum-cyan transition-colors">
+                    <span>@jaysontheo</span>
+                    <span class="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="relative z-10 w-full bg-white/80 backdrop-blur-sm border-t border-outline-variant/90">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 py-8 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+      <span class="font-mono text-label-md text-on-surface-variant">© 2026 JAYSON THEO · FINANCIAL AI RESEARCH LAB</span>
+      <a class="font-mono text-label-md text-on-surface-variant hover:text-quantum-cyan transition-colors" href="#">返回顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- Scripts: Ambient Riemann-Siegel Background Engine + Code Typewriter + Telemetry -->
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      /* 1. Code Block Typewriter */
+      const codeEl = document.getElementById("typewriter-code");
+      const replayBtn = document.getElementById("replay-code");
+      const phaseEl = document.getElementById("phase-readout");
+      const headerFormulaEl = document.getElementById("header-formula");
+      const edgeTelemetryEl = document.getElementById("edge-telemetry");
+
+      const tokens = [
+        { text: "class ", cls: "text-[#4F46E5] font-medium" },
+        { text: "FinancialIntelligence", cls: "text-[#0284C7] font-medium" },
+        { text: ":\n    researcher = ", cls: "text-[#090D16]" },
+        { text: '"Jayson Theo"', cls: "text-[#0F766E]" },
+        { text: "\n    domains = [\n        ", cls: "text-[#090D16]" },
+        { text: '"LLM"', cls: "text-[#0F766E]" },
+        { text: ", ", cls: "text-[#526074]" },
+        { text: '"Quant"', cls: "text-[#0F766E]" },
+        { text: ", ", cls: "text-[#526074]" },
+        { text: '"AI_Investing"', cls: "text-[#0F766E]" },
+        { text: ",\n        ", cls: "text-[#526074]" },
+        { text: '"Agents"', cls: "text-[#0F766E]" },
+        { text: ", ", cls: "text-[#526074]" },
+        { text: '"Ontology"', cls: "text-[#0F766E]" },
+        { text: ", ", cls: "text-[#526074]" },
+        { text: '"FDE"', cls: "text-[#0F766E]" },
+        { text: "\n    ]", cls: "text-[#090D16]" }
+      ];
+
+      let typeTimer = null;
+      function renderInstantCode() {
+        codeEl.innerHTML = "";
+        tokens.forEach((t) => {
+          const s = document.createElement("span");
+          s.className = t.cls;
+          s.textContent = t.text;
+          codeEl.appendChild(s);
+        });
+      }
+      function runTypewriter() {
+        if (typeTimer) clearTimeout(typeTimer);
+        if (reducedMotion) { renderInstantCode(); return; }
+        codeEl.innerHTML = "";
+        let ti = 0, ci = 0, cur = null;
+        function step() {
+          if (ti >= tokens.length) return;
+          const tk = tokens[ti];
+          if (ci === 0) {
+            cur = document.createElement("span");
+            cur.className = tk.cls;
+            codeEl.appendChild(cur);
+          }
+          cur.textContent += tk.text[ci++];
+          if (ci >= tk.text.length) { ti++; ci = 0; }
+          typeTimer = setTimeout(step, 24);
+        }
+        step();
+      }
+      runTypewriter();
+      if (replayBtn) replayBtn.addEventListener("click", runTypewriter);
+
+      if (!reducedMotion && phaseEl) {
+        let pTick = 0;
+        setInterval(() => {
+          pTick += 0.08;
+          const theta = (0.38 + 0.06 * Math.sin(pTick)).toFixed(2);
+          const phi = (1.24 + 0.14 * Math.cos(pTick * 0.7)).toFixed(2);
+          phaseEl.textContent = `θ=${theta}π · φ=${phi}π`;
+        }, 320);
+      }
+
+      /* 2. Ambient Full-Viewport Riemann Hypothesis Dynamic Layer */
+      const canvas = document.getElementById("ambient-riemann-canvas");
+      const ZEROS = [14.1347, 21.0220, 25.0109, 30.4249, 32.9351, 37.5862, 40.9187, 43.3271, 48.0052, 49.7738];
+      const T_MIN = 6.0;
+      const T_MAX = 52.0;
+
+      function riemannTheta(t) {
+        return (t / 2) * Math.log(t / (2 * Math.PI)) - t / 2 - Math.PI / 8 + 1 / (48 * t) + 7 / (5760 * t * t * t);
+      }
+
+      function hardyZ(t) {
+        const theta = riemannTheta(t);
+        const a = Math.sqrt(t / (2 * Math.PI));
+        const N = Math.floor(a);
+        const p = a - N;
+        let sum = 0;
+        for (let n = 1; n <= N; n++) {
+          sum += Math.cos(theta - t * Math.log(n)) / Math.sqrt(n);
+        }
+        const denom = Math.cos(2 * Math.PI * p);
+        const c0 = Math.abs(denom) > 1e-4
+          ? Math.cos(2 * Math.PI * (p * p - p - 1 / 16)) / denom
+          : 0;
+        const sign = ((N - 1) % 2 === 0) ? 1 : -1;
+        return 2 * sum + sign * Math.pow(t / (2 * Math.PI), -0.25) * c0;
+      }
+
+      function zetaCritical(t) {
+        const z = hardyZ(t);
+        const th = riemannTheta(t);
+        return { z, re: z * Math.cos(th), im: -z * Math.sin(th) };
+      }
+
+      const SAMPLES = [];
+      for (let t = T_MIN; t <= T_MAX + 0.001; t += 0.1) {
+        SAMPLES.push({ t, ...zetaCritical(t) });
+      }
+
+      let currentT = 14.13;
+      let lastTelemetry = 0;
+
+      function renderAmbient(now) {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+          canvas.width = Math.round(w * dpr);
+          canvas.height = Math.round(h * dpr);
+        }
+        const ctx = canvas.getContext("2d");
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, w, h);
+
+        // (A) Translucent Complex ζ(1/2 + it) Orbit Spiral in Upper-Right Ambient Space
+        const spX = w * 0.80;
+        const spY = h * 0.34;
+        const spScale = Math.min(w, h) * 0.125;
+
+        // Subtle origin crosshairs
+        ctx.strokeStyle = "rgba(2, 132, 199, 0.05)";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(spX - spScale * 2.2, spY); ctx.lineTo(spX + spScale * 2.2, spY);
+        ctx.moveTo(spX, spY - spScale * 2.2); ctx.lineTo(spX, spY + spScale * 2.2);
+        ctx.stroke();
+
+        // Trailing ζ(1/2+it) spiral
+        const tStart = Math.max(T_MIN, currentT - 12.0);
+        const trail = [];
+        for (let t = tStart; t <= currentT; t += 0.06) {
+          trail.push(zetaCritical(t));
+        }
+        const cur = zetaCritical(currentT);
+        trail.push(cur);
+
+        for (let i = 1; i < trail.length; i++) {
+          const p = i / trail.length;
+          ctx.strokeStyle = `rgba(2, 132, 199, ${0.02 + p * p * 0.11})`;
+          ctx.lineWidth = 0.8 + p * 0.7;
+          ctx.beginPath();
+          ctx.moveTo(spX + trail[i - 1].re * spScale, spY - trail[i - 1].im * spScale);
+          ctx.lineTo(spX + trail[i].re * spScale, spY - trail[i].im * spScale);
+          ctx.stroke();
+        }
+
+        // Subtle zero-crossing ripple at spiral origin
+        const mag = Math.hypot(cur.re, cur.im);
+        if (mag < 0.45) {
+          const k = 1 - mag / 0.45;
+          ctx.beginPath();
+          ctx.arc(spX, spY, 6 + k * 28, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(79, 70, 229, ${k * 0.16})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+        ctx.beginPath();
+        ctx.arc(spX + cur.re * spScale, spY - cur.im * spScale, 2.4, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(2, 132, 199, 0.35)";
+        ctx.fill();
+
+        // (B) Full-Width Translucent Hardy Z(t) Wave Sweeping Quietly Along Lower Viewport
+        const waveY = h * 0.78;
+        const waveAmp = Math.min(h * 0.055, 44);
+        const mapX = (t) => ((t - T_MIN) / (T_MAX - T_MIN)) * w;
+        const mapY = (z) => waveY - z * waveAmp;
+
+        // Critical line axis
+        ctx.strokeStyle = "rgba(15, 23, 42, 0.04)";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(0, waveY);
+        ctx.lineTo(w, waveY);
+        ctx.stroke();
+
+        // Faint full Z(t) waveform
+        ctx.strokeStyle = "rgba(79, 70, 229, 0.065)";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        SAMPLES.forEach((s, idx) => {
+          const x = mapX(s.t), y = mapY(s.z);
+          if (idx === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+
+        // Active glowing trace behind currentT
+        ctx.strokeStyle = "rgba(2, 132, 199, 0.14)";
+        ctx.lineWidth = 1.3;
+        ctx.beginPath();
+        let started = false;
+        for (let i = 0; i < SAMPLES.length; i++) {
+          const s = SAMPLES[i];
+          if (s.t < currentT - 14 || s.t > currentT) continue;
+          const x = mapX(s.t), y = mapY(s.z);
+          if (!started) { ctx.moveTo(x, y); started = true; }
+          else ctx.lineTo(x, y);
+        }
+        if (started) ctx.lineTo(mapX(currentT), mapY(cur.z));
+        ctx.stroke();
+
+        // Subtle zero-crossing ripples on the critical line
+        ZEROS.forEach((zt) => {
+          const zx = mapX(zt);
+          const dist = Math.abs(currentT - zt);
+          ctx.beginPath();
+          ctx.arc(zx, waveY, 2, 0, Math.PI * 2);
+          ctx.fillStyle = dist < 1.2 ? "rgba(2, 132, 199, 0.35)" : "rgba(79, 70, 229, 0.12)";
+          ctx.fill();
+          if (dist < 1.0) {
+            const k = 1 - dist;
+            ctx.beginPath();
+            ctx.arc(zx, waveY, 4 + k * 20, 0, Math.PI * 2);
+            ctx.strokeStyle = `rgba(2, 132, 199, ${k * 0.22})`;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        });
+
+        // Update quiet micro-telemetry in header & right edge
+        if (now - lastTelemetry > 180) {
+          lastTelemetry = now;
+          const zStr = (cur.z >= 0 ? "+" : "") + cur.z.toFixed(3);
+          if (headerFormulaEl) {
+            headerFormulaEl.textContent = `ζ(½ + ${currentT.toFixed(2)}i) · Z=${zStr}`;
+          }
+          if (edgeTelemetryEl) {
+            edgeTelemetryEl.textContent = `Re(s)=0.5 · t=${currentT.toFixed(3)} · Z=${zStr}`;
+          }
+        }
+      }
+
+      let lastTime = performance.now();
+      function loop(now) {
+        const dt = Math.min((now - lastTime) / 1000, 0.05);
+        lastTime = now;
+        currentT += dt * 1.35;
+        if (currentT > T_MAX) currentT = T_MIN;
+        renderAmbient(now);
+        requestAnimationFrame(loop);
+      }
+
+      window.addEventListener("resize", () => renderAmbient(performance.now()));
+      renderAmbient(performance.now());
+      if (!reducedMotion) requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>
